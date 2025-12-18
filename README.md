@@ -6,7 +6,7 @@ This repo focuses on **how feature flags should be integrated**, not just toggle
 
 ---
 
-## ⭐ What This Demo Shows
+## What This Demo Shows
 
 - Centralised, type-safe feature flag definitions
 - Feature flag provider pattern
@@ -19,7 +19,7 @@ Designed to mirror how feature flags are used in **real-world frontend systems**
 
 ---
 
-## 🚀 Why Feature Flags Matter
+## Why Feature Flags Matter
 
 Feature flags enable teams to:
 
@@ -34,7 +34,7 @@ This repo demonstrates a scalable way to do that.
 
 ---
 
-## 🧠 Core Idea: Feature Boundaries
+## Core Idea: Feature Boundaries
 
 Instead of scattering flag checks across components, we introduce a **Feature boundary**:
 
@@ -76,7 +76,7 @@ This keeps the codebase **clean, testable, and rollback-friendly**.
 
 ---
 
-## 🧪 Demo Features
+## Demo Features
 
 - Toggle feature flags live via UI
 - Switch between old and new implementations instantly
@@ -103,7 +103,7 @@ src/
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - React
 - TypeScript
@@ -112,7 +112,7 @@ src/
 
 ---
 
-## 📦 Installation
+## Installation
 
 ```bash
 npm install
@@ -123,7 +123,7 @@ Open `http://localhost:5173`
 
 ---
 
-## 📝 Notes
+## Notes
 
 - Feature flags are mocked locally for simplicity
 - In real systems, flags typically come from:
